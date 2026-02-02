@@ -1,0 +1,55 @@
+/* Page Background */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #82a0bf;
+  margin: 0;
+}
+
+/* Main Container */
+.addbook {
+  width: 350px;
+  margin: 50px auto;
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+/* Heading */
+.addbook h2 {
+  color: #333;
+}
+
+/* Form Layout */
+.form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Labels */
+.form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Input Fields */
+.form input {
+  padding: 8px;
+  margin-top: 5px;
+}
+
+/* Submit Button */
+.form button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Button Hover */
+.form button:hover {
+  background-color: #0056b3;
+}
